@@ -1,0 +1,98 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: white;
+}
+
+/* Container */
+.container {
+  margin-top: 50px;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  width: 220px;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff7eb3;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button Hover Effect */
+button:hover {
+  background-color: #ff4e91;
+  transform: scale(1.05);
+}
+
+/* Bookmark List */
+ul {
+  padding: 0;
+  margin-top: 30px;
+}
+
+/* Bookmark Item Card */
+li {
+  list-style: none;
+  background: white;
+  color: black;
+  margin: 15px auto;
+  padding: 15px;
+  width: 60%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+/* Hover Effect on Card */
+li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Link Styling */
+a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Link Hover */
+a:hover {
+  color: #ff4e91;
+}
+
+/* Delete Button */
+li button {
+  background-color: #ff4e4e;
+}
+
+/* Delete Button Hover */
+li button:hover {
+  background-color: #e60000;
+}
